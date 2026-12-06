@@ -1,6 +1,9 @@
 name: Atualizar Saldos Mostardas
 
 on:
+  push:
+    paths:
+      - "balancete.csv"
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
@@ -20,10 +23,12 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Instalar bibliotecas
-        run: pip install requests beautifulsoup4
+      - name: Instalar navegador do robô
+        run: |
+          pip install playwright
+          playwright install chromium
 
-      - name: Executar coletor PRONIM TB
+      - name: Executar coletor
         run: python coletor.py
 
       - name: Publicar dados.json atualizado
