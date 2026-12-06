@@ -1,0 +1,20 @@
+{
+  "municipio": "Prefeitura Municipal de Mostardas - RS",
+  "exercicio": 2026,
+  "atualizado_em": "06/12/2026 11:28",
+  "secretarias": [
+    "Gabinete do Prefeito",
+    "Secretaria Municipal de Administração",
+    "Secretaria Municipal de Finanças",
+    "Secretaria Municipal de Educação",
+    "Secretaria Municipal de Saúde",
+    "Secretaria Municipal de Obras e Viação",
+    "Secretaria Municipal de Assistência Social, Trabalho e Habitação",
+    "Secretaria Municipal de Agricultura, Pecuária e Pesca",
+    "Secretaria Municipal de Turismo, Cultura e Desporto",
+    "Secretaria Municipal de Meio Ambiente e Urbanismo",
+    "Encargos Gerais do Município"
+  ],
+  "total_dotacoes": 0,
+  "dotacoes": []
+}
